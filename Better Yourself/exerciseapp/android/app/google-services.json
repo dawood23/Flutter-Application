@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "14722193573",
+    "project_id": "better-yourself-cbf13",
+    "storage_bucket": "better-yourself-cbf13.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14722193573:android:f897f65994e64e8b8fd54c",
+        "android_client_info": {
+          "package_name": "com.example.exerciseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeEomAfroBzazFgx0j6H3xBPurQGDrFNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
